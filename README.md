@@ -98,5 +98,5 @@ Daima çalışan, asla eskimeyen betikler.
 ---
 
 <p align="center">
-  <sub>Masterfully crafted by <b>Bahattin Yunus</b>. Bilgisayarın senin bir parçan olsun. 🚀</sub>
+  <sub>Masterfully crafted by <b>Yunus ÇETİN</b>. Bilgisayarın senin bir parçan olsun. 🚀</sub>
 </p>

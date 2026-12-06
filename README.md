@@ -100,3 +100,7 @@ Daima çalışan, asla eskimeyen betikler.
 <p align="center">
   <sub>Masterfully crafted by <b>Yunus ÇETİN</b>. Bilgisayarın senin bir parçan olsun. 🚀</sub>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

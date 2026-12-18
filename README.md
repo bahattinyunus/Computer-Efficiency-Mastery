@@ -4,7 +4,7 @@
 
 > "Bilgisayarını değil, bilgisayarın seni kullansın. Uzvun gibi olsun; düşünce hızıyla aksiyon al. Artık sadece bir kullanıcı değilsin, sen bir sistem mimarısın." — Power User Motto
 
-![Total Files](https://img.shields.io/github/directory-file-count/bahattinyunus/bilgisayar_efektif__kullanim?style=for-the-badge)
+![Total Files](https://img.shields.io/github/directory-file-count/bahattinyunus/computer-productivity-lab?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge)
 ![Neovim](https://img.shields.io/badge/Vim-Mastery-green?style=for-the-badge&logo=neovim)
 ![Terminal](https://img.shields.io/badge/Terminal-Focus-black?style=for-the-badge&logo=windowsterminal)
